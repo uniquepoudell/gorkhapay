@@ -373,7 +373,27 @@ def render_guide(cfg: dict, g: dict) -> str:
 {ad_unit(m, m.get('adsense_slot_inline', ''), 'In-article ad')}
 <p class="muted small">Last checked {esc(cfg['site'].get('data_checked'))}. Rules and fees change, so confirm with your provider or bank.</p>
 <p><a class="btn" href="../index.html">Compare providers</a></p></article>"""
-    return page_shell(cfg, g["title"], body, path=f"guides/{g['slug']}.html", depth=1, description=g["summary"])
+    return page_shell(cfg, g["title"], body, path=f"guides/{g['slug']}.html", depth=1, description=g["summary"],
+                      head_extra=guide_jsonld(cfg, g))
+
+
+def guide_jsonld(cfg: dict, g: dict) -> str:
+    """Article + breadcrumb structured data, so search results can show the guide's title, date and trail."""
+    s = cfg["site"]
+    base = s.get("base_url", "").rstrip("/") + "/"
+    url = f"{base}guides/{g['slug']}.html"
+    data = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["summary"],
+         "mainEntityOfPage": url, "dateModified": s.get("data_checked", ""),
+         "publisher": {"@type": "Organization", "name": s["name"], "url": base}},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": s["name"], "item": base},
+            {"@type": "ListItem", "position": 2, "name": "Guides", "item": f"{base}guides/index.html"},
+            {"@type": "ListItem", "position": 3, "name": g["title"], "item": url}]},
+    ]
+    ld = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'\n<script type="application/ld+json">{ld}</script>'
+
 
 
 def render_about(cfg: dict) -> str:
