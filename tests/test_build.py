@@ -21,6 +21,10 @@ def main():
         for g in cfg["guides"]:
             assert (ROOT / "content/guides" / f"{g['slug']}.html").exists(), f"guide body missing: {g['slug']}"
             assert (out / "guides" / f"{g['slug']}.html").exists()
+            gpage = (out / "guides" / f"{g['slug']}.html").read_text(encoding="utf-8")
+            gld = json.loads(gpage.split('<script type="application/ld+json">')[1].split("</script>")[0])
+            assert [d["@type"] for d in gld] == ["Article", "BreadcrumbList"], g["slug"]
+            assert gld[0]["headline"] == g["title"]
         index = (out / "index.html").read_text(encoding="utf-8")
         assert "never take, hold or move your money" in index, "disclaimer missing"
         assert '"@type": "FAQPage"' in index and "Common questions" in index, "home FAQ missing"
