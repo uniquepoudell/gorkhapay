@@ -72,7 +72,7 @@
       "payout": [
         "Bank account",
         "Cash pickup (IME agents)",
-        "IME Pay wallet"
+        "Khalti by IME wallet (formerly IME Pay)"
       ],
       "best_for": "Cash pickup anywhere in Nepal, including remote districts",
       "official_url": "",
@@ -222,6 +222,29 @@
       "summary": "Unlicensed transfers are illegal in Nepal and Australia, and you lose all protection if money goes missing."
     },
     {
+      "slug": "receive-money-esewa-khalti-wallet",
+      "title": "Receiving money in eSewa or Khalti from Australia",
+      "summary": "How money from Australia reaches an eSewa or Khalti (Khalti by IME, formerly IME Pay) wallet, and what your family needs to check first.",
+      "faq": [
+        [
+          "Can I send money from Australia straight to an eSewa wallet?",
+          "Yes, through a licensed remittance provider that offers an eSewa payout. You enter the receiver's eSewa-registered mobile number and name. Check in the provider's app that eSewa is offered before you pay."
+        ],
+        [
+          "What happened to IME Pay?",
+          "IME Pay merged with Khalti, and the combined wallet is called Khalti by IME. IME Pay users were asked to move their account into a Khalti account."
+        ],
+        [
+          "Is there a limit on how much a wallet can receive?",
+          "Yes. Wallets have balance and transaction limits under Nepal Rastra Bank rules, and they change. Your family can see current limits in the wallet app. For large amounts, a bank deposit is usually better."
+        ],
+        [
+          "Does GorkhaPay send the money?",
+          "No. GorkhaPay is a free comparison and guide site. We never take, hold or move your money."
+        ]
+      ]
+    },
+    {
       "slug": "cash-pickup-vs-bank-vs-wallet",
       "title": "Cash pickup, bank deposit or eSewa and Khalti?",
       "summary": "Which payout method suits your family, with the trade-offs in cost and speed."
@@ -277,7 +300,8 @@
         "related_guides": [
           "send-money-australia-to-nepal",
           "spot-remittance-scam",
-          "send-money-nepal-to-australia"
+          "send-money-nepal-to-australia",
+          "receive-money-esewa-khalti-wallet"
         ],
         "facts_checked": "2026-11-26",
         "price_aud": 5,
