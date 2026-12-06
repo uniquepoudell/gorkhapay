@@ -4,7 +4,7 @@ The weekly routine takes the top unchecked item. Add ideas at the bottom. Rememb
 
 - [ ] (Hold until August 2027, ahead of the festival season) How to send money to Nepal for Dashain and Tihar without paying extra (timing, comparing early, promos; no invented rates)
 - [x] Best AUD to NPR rate today: what the mid-market rate means and how to compare quotes (targets the top search term; link the live rate on the home page, no made-up provider rates) (published 2026-11-29)
-- [ ] eSewa, Khalti and IME Pay: how receiving money into a Nepali wallet works (link official sites)
+- [x] eSewa, Khalti and IME Pay: how receiving money into a Nepali wallet works (link official sites) (published 2026-12-06; IME Pay is now Khalti by IME)
 - [ ] Moving savings home when you leave Australia: getting your super back (DASP) and tax refund, explained in general (link ATO; registered tax agent disclaimer; add to related_guides of leaving-australia-checklist)
 - [ ] Student visa money rules in general: what "evidence of funds" means and where to read the official requirement (link Home Affairs; MARA disclaimer)
 - [x] How to spot a remittance scam or fake agent on Facebook (AUSTRAC register check, red flags) (published 2026-11-26)
@@ -19,3 +19,5 @@ The weekly routine takes the top unchecked item. Add ideas at the bottom. Rememb
 - [ ] New to Australia from Nepal: first-week money checklist (TFN, bank account, SIM, OSHC, sending money home), general info with official links
 - [ ] How to read a remittance receipt: transfer number, rate, fee and what your family needs to collect
 - [ ] Sending money to Nepal in an emergency on a weekend or public holiday: what still works (no invented times; link providers' help pages)
+- [ ] Khalti by IME for families who used IME Pay: what changed and what to check before receiving money (link Khalti; no limits unless sourced)
+- [ ] Receiving money from Australia when the wallet name and citizenship name differ: fixing a held or returned transfer (general steps, link providers' help pages)

@@ -242,7 +242,7 @@ HOME_FAQ = [
      "registered with AUSTRAC. If hundi money goes missing you have no protection."),
     ("Can my family receive money without a bank account?",
      "Yes. Many providers pay out as cash at an agent, where the receiver shows ID and the tracking number, or into a "
-     "mobile wallet such as eSewa, Khalti or IME Pay."),
+     "mobile wallet such as eSewa or Khalti (now Khalti by IME, which took over IME Pay)."),
     ("Does GorkhaPay send the money?",
      "No. GorkhaPay is a free comparison and guide site. We never take, hold or move your money. You send directly "
      "with a licensed provider."),
@@ -324,7 +324,7 @@ GorkhaPay never takes or moves money itself.</p></section>
 <section id="au-np"><h2>Australia to Nepal</h2>
 <ol class="steps"><li>Choose a provider below (compare costs on the <a href="index.html">home page</a>).</li>
 <li>Sign up and verify your ID (passport or Australian driver licence).</li>
-<li>Add your family's bank account, wallet (eSewa, Khalti, IME Pay) or cash pickup details.</li>
+<li>Add your family's bank account, wallet (eSewa, Khalti) or cash pickup details.</li>
 <li>Pay by bank transfer, PayID or card, and share the tracking number with the receiver.</li></ol>
 <ul class="cards">{cards(au_np)}</ul></section>
 
@@ -369,6 +369,7 @@ def render_guide(cfg: dict, g: dict) -> str:
     body = f"""<article class="guide"><p class="crumbs"><a href="index.html">Guides</a></p>
 <h1>{esc(g['title'])}</h1><p class="lead">{esc(g['summary'])}</p>
 {load_guide(g['slug'])}
+{faq_section(g['faq']) if g.get('faq') else ''}
 {product_promo(cfg, g['slug'], '../')}
 {ad_unit(m, m.get('adsense_slot_inline', ''), 'In-article ad')}
 <p class="muted small">Last checked {esc(cfg['site'].get('data_checked'))}. Rules and fees change, so confirm with your provider or bank.</p>

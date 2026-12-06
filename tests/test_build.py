@@ -25,6 +25,13 @@ def main():
             gld = json.loads(gpage.split('<script type="application/ld+json">')[1].split("</script>")[0])
             assert [d["@type"] for d in gld] == ["Article", "BreadcrumbList"], g["slug"]
             assert gld[0]["headline"] == g["title"]
+            # optional per-guide FAQ: visible questions plus FAQPage structured data
+            if g.get("faq"):
+                assert '"@type": "FAQPage"' in gpage and "Common questions" in gpage, g["slug"]
+                for q, _ in g["faq"]:
+                    assert build.esc(q) in gpage, q
+            else:
+                assert '"@type": "FAQPage"' not in gpage, g["slug"]
         index = (out / "index.html").read_text(encoding="utf-8")
         assert "never take, hold or move your money" in index, "disclaimer missing"
         assert '"@type": "FAQPage"' in index and "Common questions" in index, "home FAQ missing"
