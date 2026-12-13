@@ -194,7 +194,25 @@
     {
       "slug": "send-money-australia-to-nepal",
       "title": "How to send money from Australia to Nepal",
-      "summary": "Step by step: choose a provider, verify your ID, add your family's bank or wallet, and pay."
+      "summary": "Step by step: choose a provider, verify your ID, add your family's bank or wallet, and pay.",
+      "faq": [
+        [
+          "What is the safest way to send money from Australia to Nepal?",
+          "Use a remittance provider registered with AUSTRAC in Australia that pays out through a company or bank licensed by Nepal Rastra Bank. Never use hundi or an unregistered Facebook agent."
+        ],
+        [
+          "How can my family receive the money?",
+          "Into a Nepali bank account, a mobile wallet such as eSewa or Khalti, or as cash at a pickup agent. Bank deposit is usually cheapest; cash pickup suits family without a bank account."
+        ],
+        [
+          "How do I find the cheapest way to send?",
+          "Compare how many rupees arrive, not just the fee, because a 'zero fee' provider can still cost more through a weaker exchange rate. Paying by bank transfer or PayID is usually cheaper than by card."
+        ],
+        [
+          "What ID do I need to send money?",
+          "Usually a passport or Australian driver licence, and sometimes proof of address. Larger transfers may ask where the money came from. This is a legal requirement."
+        ]
+      ]
     },
     {
       "slug": "spot-remittance-scam",
@@ -210,6 +228,33 @@
       "slug": "aud-to-npr-rate-explained",
       "title": "AUD to NPR rate today: what it means and how to compare quotes",
       "summary": "The difference between the Google rate, Nepal Rastra Bank's rate and the rate you get, and how to compare quotes by rupees received."
+    },
+    {
+      "slug": "super-and-tax-refund-when-leaving-australia",
+      "title": "Leaving Australia: getting your super (DASP) and tax refund back to Nepal",
+      "summary": "How temporary visa holders usually claim super as DASP and get a tax refund after leaving Australia, and how to move the money home safely. General information with ATO links.",
+      "faq": [
+        [
+          "Can I get my super back when I leave Australia?",
+          "If you worked here on an eligible temporary visa, your visa has ended and you have left Australia, you can usually claim it as a Departing Australia Superannuation Payment (DASP). Permanent residents and Australian or New Zealand citizens can't. Check the ATO DASP page for the full rules."
+        ],
+        [
+          "Can I apply for DASP before I leave?",
+          "You can start and save the free ATO online application before you fly, but you can only submit it after you have left Australia and your visa has ended."
+        ],
+        [
+          "Is DASP taxed?",
+          "Yes. Tax is taken out before you are paid, at rates set by the ATO, which are higher for super earned on a working holiday visa. You don't include DASP in your tax return."
+        ],
+        [
+          "Can I lodge my tax return from Nepal?",
+          "Yes. After the tax year ends on 30 June you can lodge online from overseas if your myGov account is linked to the ATO. Some people leaving permanently can lodge early on a paper return."
+        ],
+        [
+          "Does GorkhaPay claim my super or send the money?",
+          "No. GorkhaPay is a free guide and comparison site. We never take, hold or move money. For advice on your situation, see a registered tax agent."
+        ]
+      ]
     },
     {
       "slug": "cheapest-way-to-send",
@@ -272,6 +317,7 @@
           "A notes page for fund numbers, dates and receipts"
         ],
         "related_guides": [
+          "super-and-tax-refund-when-leaving-australia",
           "send-money-australia-to-nepal",
           "why-avoid-hundi"
         ],
