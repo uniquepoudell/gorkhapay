@@ -25,6 +25,9 @@ def main():
             gld = json.loads(gpage.split('<script type="application/ld+json">')[1].split("</script>")[0])
             assert [d["@type"] for d in gld] == ["Article", "BreadcrumbList"], g["slug"]
             assert gld[0]["headline"] == g["title"]
+            # social sharing tags: guides are articles with their own canonical URL
+            assert '<meta property="og:type" content="article">' in gpage, g["slug"]
+            assert f'<meta property="og:url" content="https://gorkhapay.com.np/guides/{g["slug"]}.html">' in gpage, g["slug"]
             # optional per-guide FAQ: visible questions plus FAQPage structured data
             if g.get("faq"):
                 assert '"@type": "FAQPage"' in gpage and "Common questions" in gpage, g["slug"]

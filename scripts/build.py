@@ -147,7 +147,7 @@ def product_promo(cfg: dict, guide_slug: str, up: str) -> str:
 
 
 def page_shell(cfg: dict, title: str, body: str, *, description: str, path: str, depth: int = 0,
-               noindex: bool = False, head_extra: str = "") -> str:
+               noindex: bool = False, head_extra: str = "", og_type: str = "website") -> str:
     s, m = cfg["site"], cfg.get("monetization", {})
     up = "../" * depth
     full_title = f"{title} | {s['name']}" if title != s["name"] else f"{s['name']}: {s['tagline']}"
@@ -183,7 +183,11 @@ def page_shell(cfg: dict, title: str, body: str, *, description: str, path: str,
 {'<meta name="robots" content="noindex">' if noindex else ''}{head_extra}
 <meta property="og:title" content="{esc(full_title)}">
 <meta property="og:description" content="{esc(description)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{esc(og_type)}">
+<meta property="og:url" content="{esc(canonical)}">
+<meta property="og:site_name" content="{esc(s['name'])}">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{up}static/style.css">
 {adsense}
@@ -374,7 +378,7 @@ def render_guide(cfg: dict, g: dict) -> str:
 {ad_unit(m, m.get('adsense_slot_inline', ''), 'In-article ad')}
 <p class="muted small">Last checked {esc(cfg['site'].get('data_checked'))}. Rules and fees change, so confirm with your provider or bank.</p>
 <p><a class="btn" href="../index.html">Compare providers</a></p></article>"""
-    return page_shell(cfg, g["title"], body, path=f"guides/{g['slug']}.html", depth=1, description=g["summary"],
+    return page_shell(cfg, g["title"], body, path=f"guides/{g['slug']}.html", depth=1, description=g["summary"], og_type="article",
                       head_extra=guide_jsonld(cfg, g))
 
 
