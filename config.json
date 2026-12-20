@@ -257,6 +257,33 @@
       ]
     },
     {
+      "slug": "student-visa-evidence-of-funds",
+      "title": "Student visa evidence of funds: what it means for students from Nepal",
+      "summary": "What showing financial capacity and genuine access to funds means for an Australian student visa, where to find the current Home Affairs amounts, and how to send the money from Nepal safely. General information with official links.",
+      "faq": [
+        [
+          "How much money do I need to show for an Australian student visa?",
+          "Home Affairs sets the amounts and changes them from time to time, so we don't quote them. Read the current figures on the Home Affairs evidence of financial capacity page and use the Document Checklist tool for your own situation."
+        ],
+        [
+          "Can my parents in Nepal pay for my studies?",
+          "Yes, family members often help. Home Affairs may ask for evidence of your relationship, their identity documents, and any history of them supporting you."
+        ],
+        [
+          "Will a recent large deposit cause problems?",
+          "Home Affairs asks applicants to explain recent large deposits. Keep records that show where the money came from."
+        ],
+        [
+          "Does an education loan count?",
+          "It can. Home Affairs says the best evidence of genuine access to a loan is disbursement, and asks for the loan terms and full amount if it is paid before the visa is decided."
+        ],
+        [
+          "Does GorkhaPay give visa advice or send money?",
+          "No. GorkhaPay is a free guide and comparison site and never takes, holds or moves money. For advice on your situation, see a registered migration agent (MARA)."
+        ]
+      ]
+    },
+    {
       "slug": "cheapest-way-to-send",
       "title": "How to find the cheapest transfer",
       "summary": "Why a zero fee can still cost more, and how to compare the amount your family actually receives."
@@ -347,7 +374,8 @@
           "send-money-australia-to-nepal",
           "spot-remittance-scam",
           "send-money-nepal-to-australia",
-          "receive-money-esewa-khalti-wallet"
+          "receive-money-esewa-khalti-wallet",
+          "student-visa-evidence-of-funds"
         ],
         "facts_checked": "2026-11-26",
         "price_aud": 5,
